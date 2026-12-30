@@ -1,0 +1,8 @@
+streamlit
+gradio
+langchain
+langchain-core
+langchain-google-genai
+pydantic
+redis
+langfuse
